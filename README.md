@@ -113,7 +113,21 @@ https://8.180189.com
 
 摸鱼	  http://我不是.摸鱼儿.top	 
 
-王二小放牛娃	  http://tvbox.王二小放牛娃.top	  
+王二小放牛娃	  http://tvbox.王二小放牛娃.top
+
+王小二接口 https://9280.kstore.vip/newwex.json
+
+潇洒接口 https://qist.wyfc.qzz.io/xiaosa/api.json
+
+宝盒接口 http://宝盒接口.top
+
+饭太硬接口 https://qist.wyfc.qzz.io/fty.json
+
+王二小放牛娃接口 http://tv.999888987.xyz
+
+肥猫线路接口 http://肥猫.com/
+
+二月红接口 https://700sjro44343.vicp.fun/eggp/0211/tv.json
 
 备用接口
 
