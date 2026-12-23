@@ -218,6 +218,7 @@ PG接口  https://clun.top/jsm.json
 
 伦理18+   https://clun.top/fun.json
 
+神秘的哥哥 https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp
 
 🔹 TVBox / 影视仓单接口大全二
 
