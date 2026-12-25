@@ -107,6 +107,8 @@ https://8.180189.com
 
 首选推荐-青龙     https://5.180189.com/api.php?act=config
 
+推荐-授权源优质 https://6.180189.com/?source=json
+
 饭太硬	  http://www.饭太硬.net/tv	 
 
 肥猫	  http://肥猫.net/	
@@ -119,6 +121,8 @@ https://8.180189.com
 备用接口
 
 名称	接口地址	
+
+推荐-授权源优质 https://6.180189.com/?source=json
 
 饭太硬备用	 http://www.饭太硬.xyz/tv
 
@@ -161,6 +165,8 @@ https://8.180189.com
 名称	接口地址
 
 推荐-青龙优质    https://5.180189.com/api.php?act=config
+
+推荐-授权源优质 https://6.180189.com/?source=json
 
 饭太硬	 http://www.饭太硬.net/tv
 
@@ -224,9 +230,11 @@ PG接口  https://clun.top/jsm.json
 
 名称	接口地址
 
-推荐-青龙优质     https://5.180189.com/api.php?act=config
+推荐-青龙优质   https://5.180189.com/api.php?act=config
 
-太硬	http://www.饭太硬.net/tv
+推荐-授权源优质  https://6.180189.com/?source=json
+
+饭太硬	http://www.饭太硬.net/tv
 
 
 摸鱼儿	http://www.y456y.com
