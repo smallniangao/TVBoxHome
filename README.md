@@ -1,5 +1,5 @@
 # TVBoxHome
-TVBox、影视仓、蜂蜜影视、OK影视、CatBox、影迷、EasyBox、小苹果影视、影视接口大全,  影视仓官网接口地址大全，TVBOX，影视仓下载地址，影视仓接口配置地址。
+TVBox源、影视仓地址源、蜂蜜影视接口配置地址、OK影视订阅源、CatBox线路源、影迷影视源、EasyBox、小苹果影视、影视接口大全,  影视仓官网接口地址大全，TVBOX，影视仓下载地址，影视仓接口配置地址。各种影视软件通用影视源，配置接口地址源，订阅源，线路接口地址，单仓多仓线路源，接口大全，源地址大全，订阅源大全，线路接口大全。
 
 欢迎访问 影视仓 TVBOX 接口项目！本项目专注于分享和更新稳定可用的 影视仓直播接口、影视仓配置接口、TVBox直播源地址，适用于各种电视盒子、安卓电视和 TVBox 电视版 App 用户。
 
@@ -160,7 +160,7 @@ https://8.180189.com
 
 名称	接口地址
 
-青龙     https://5.180189.com/api.php?act=config
+推荐-青龙优质    https://5.180189.com/api.php?act=config
 
 饭太硬	 http://www.饭太硬.net/tv
 
@@ -224,7 +224,7 @@ PG接口  https://clun.top/jsm.json
 
 名称	接口地址
 
-青龙     https://5.180189.com/api.php?act=config
+推荐-青龙优质     https://5.180189.com/api.php?act=config
 
 太硬	http://www.饭太硬.net/tv
 
@@ -328,7 +328,64 @@ OK	http://ok321.top/ok
 ⁠
 挺好分享多仓	http://ztha.top/TVBox/GYCK.json
 
-⁠
+⁠🔹 TVBox / 影视仓单接口大全三
+
+名称	接口地址
+
+推荐-青龙优质    https://5.180189.com/api.php?act=config
+
+推荐-授权源优质   https://6.180189.com/?source=json
+
+影视仓  https://700sjro44343.vicp.fun/240731/one/
+
+影视仓备用   http://www.影视仓.com/
+
+影视仓备用   http://www.ok影视.com/
+
+影视仓备用   http://www.影视仓.net/
+
+小盒子2027  http://xhztv.top/xhz2027
+
+小盒子4K   http://xhztv.top/4k.json
+
+小盒子单仓  http://xhztv.top/xhz
+
+刺桐娱乐  https://www.cttv.vip/ys/json/ctys.json
+
+软件小哥  http://47.96.82.41:5188/svip/svip.json
+
+幸福年年  http://150.158.52.248/tgyg/bbm.json
+
+机缘巧盒凯弟1  https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
+
+夏夏影视  https://11405.kstore.space/xiaye/qk4k.json
+
+嗷呜备用  https://9763.kstore.vip/aowu.json
+
+短剧频道  http://box.ufuzi.com/tv/qq/短剧频道/api.json
+
+动漫专属  https://www.yingm.cc/dm/dm.json
+
+王二小备用  https://9280.kstore.vip/aiwex.json
+
+嗷呜2线  https://9763.kstore.vip/aowu.json
+
+王二小（新）  https://9280.kstore.vip/newwex.json
+
+挺好分享  https://ztha.top/TVBox/thdjk.json
+
+小马线路  https://szyyds.cn/tv/x.json
+
+凯弟3线  https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
+
+月光宝盒源  https://3043.kstore.space/bhvip/bh/box.json
+
+少儿频道  https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer
+
+宝盒线路2026  https://3043.kstore.space/bhvip/bh/bh2.json
+
+拾光趣乐屋  https://jiekou.netlify.app/svip.json
+
 
 
 # ⚠️ GitHub 接口访问提示
