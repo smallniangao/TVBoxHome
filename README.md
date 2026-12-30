@@ -226,6 +226,8 @@ PG接口  https://clun.top/jsm.json
 
 神秘的哥哥 https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp
 
+小林少接口 https://ghproxy.net/https://raw.githubusercontent.com/xiaolinshao/linshao/main/1.json
+
 🔹 TVBox / 影视仓单接口大全二
 
 名称	接口地址
